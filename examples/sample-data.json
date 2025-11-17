@@ -1,0 +1,19 @@
+{
+  "employees": [
+    {"id": 1, "name": "Alice Johnson", "department": "Engineering", "salary": 95000, "startDate": "2020-01-15", "isActive": true},
+    {"id": 2, "name": "Bob Smith", "department": "Sales", "salary": 75000, "startDate": "2019-03-22", "isActive": true},
+    {"id": 3, "name": "Carol Williams", "department": "Engineering", "salary": 105000, "startDate": "2018-07-10", "isActive": true},
+    {"id": 4, "name": "David Brown", "department": "Marketing", "salary": 70000, "startDate": "2021-02-01", "isActive": true},
+    {"id": 5, "name": "Eve Davis", "department": "Engineering", "salary": 98000, "startDate": "2019-11-18", "isActive": true},
+    {"id": 6, "name": "Frank Miller", "department": "Sales", "salary": 72000, "startDate": "2020-05-30", "isActive": true},
+    {"id": 7, "name": "Grace Wilson", "department": "HR", "salary": 68000, "startDate": "2021-08-14", "isActive": true},
+    {"id": 8, "name": "Henry Moore", "department": "Engineering", "salary": 110000, "startDate": "2017-04-05", "isActive": true},
+    {"id": 9, "name": "Iris Taylor", "department": "Sales", "salary": 77000, "startDate": "2020-09-21", "isActive": true},
+    {"id": 10, "name": "Jack Anderson", "department": "Engineering", "salary": 102000, "startDate": "2018-12-03", "isActive": true},
+    {"id": 11, "name": "Karen Thomas", "department": "Marketing", "salary": 73000, "startDate": "2021-01-25", "isActive": true},
+    {"id": 12, "name": "Leo Jackson", "department": "Engineering", "salary": 97000, "startDate": "2019-06-17", "isActive": true},
+    {"id": 13, "name": "Maria White", "department": "Sales", "salary": 74000, "startDate": "2020-10-08", "isActive": false},
+    {"id": 14, "name": "Nathan Harris", "department": "HR", "salary": 71000, "startDate": "2021-03-12", "isActive": true},
+    {"id": 15, "name": "Olivia Martin", "department": "Engineering", "salary": 108000, "startDate": "2017-09-29", "isActive": true}
+  ]
+}

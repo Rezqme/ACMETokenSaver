@@ -1,0 +1,31 @@
+{
+  "name": "acme-token-saver",
+  "version": "1.0.0",
+  "description": "Optimized JSON to TOON conversion hook for Claude Code - Save 30-70% on API costs",
+  "type": "module",
+  "main": "json-to-toon-hook.mjs",
+  "scripts": {
+    "test": "node json-to-toon-hook.mjs < examples/sample-data.json"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "toon",
+    "json",
+    "token-optimization",
+    "llm",
+    "ai"
+  ],
+  "author": "Rezqme",
+  "license": "MIT",
+  "dependencies": {
+    "@toon-format/toon": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/acme-token-saver"
+  }
+}

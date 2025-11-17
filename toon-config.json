@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "minArraySize": 10,
+  "minCharSize": 200,
+  "convertCodeBlocks": true,
+  "convertInline": false,
+  "debugLogging": false,
+  "requireUniformStructure": true,
+  "_comments": {
+    "enabled": "Set to false to disable the hook entirely",
+    "minArraySize": "Minimum number of items in an array to convert (default: 10)",
+    "minCharSize": "Minimum JSON character size to attempt conversion (default: 200)",
+    "convertCodeBlocks": "Convert JSON in code blocks (```json or unmarked ```)",
+    "convertInline": "Convert inline JSON (RISKY - may cause false positives, disabled by default)",
+    "debugLogging": "Log conversion statistics to stderr for debugging",
+    "requireUniformStructure": "Only convert arrays where all objects have the same keys"
+  }
+}
